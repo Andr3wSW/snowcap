@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Snowcap mountain icon">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#A9DDF5"/><stop offset="1" stop-color="#397FAF"/></linearGradient></defs>
+  <rect width="200" height="200" rx="42" fill="#F5FAFD"/>
+  <path d="M22 151 82 48l34 52 20-29 42 80H22Z" fill="url(#g)"/>
+  <path d="m82 48 17 27-19-6-12 16-7-4 21-33Z" fill="#fff"/>
+  <path d="m136 71 14 20-16-5-11 11-9-12 22-14Z" fill="#DDF3FF"/>
+  <path d="M22 151h156" stroke="#193B59" stroke-width="7" stroke-linecap="round"/>
+</svg>
